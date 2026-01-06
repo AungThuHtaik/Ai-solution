@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Hide vertical scrollbar but keep scrolling enabled */
+
+@layer base {
+  .bg-primary {
+    @apply bg-[#141626];
+  }
+  .bg-secondary {
+    @apply bg-[#2e9bc0];
+  }
+  .primary-hover {
+    @apply hover:bg-[#00f2e4] hover:text-[#2e9bc0];
+  }
+  .secondary-hover {
+    @apply hover:bg-[#00f2e4]
+  }
+  .text-primary {
+    @apply text-[#00f2e4];
+  }
+  .text-secondary {
+    @apply text-gray-300;
+  }
+  .text-paragraph {
+    @apply text-justify;
+  }
+  .primary-button {
+    @apply bg-[##2e9bc0] text-[#141626];
+  }
+  .primary-text-hover {
+    @apply hover:text-[#2e9bc0];
+  }
+  .icon-primary{
+    @apply text-[#f87171]
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+    -webkit-transform: translateX(0);
+    -moz-transform: translateX(0);
+    -ms-transform: translateX(0);
+    -o-transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+    -webkit-transform: translateX(-100%);
+    -moz-transform: translateX(-100%);
+    -ms-transform: translateX(-100%);
+    -o-transform: translateX(-100%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 10s linear infinite;
+  -webkit-animation: marquee 10s linear infinite;
+}
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

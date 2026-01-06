@@ -1,0 +1,298 @@
+[
+  {
+    "id": 1,
+    "title": "Healthcare",
+    "image": "https://harvestportfolios.com/wp-content/uploads/2023/10/How-AI-Is-Changing-Healthcare-1.webp",
+    "overview": "AI is transforming healthcare by improving diagnostics, patient care, and operational efficiency.",
+    "key_features": [
+        {
+            "text": "AI-powered diagnostics and imaging",
+            "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+        },
+        {
+            "text": "Predictive analytics for disease prevention",
+            "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+        },
+        {
+            "text": "Automated patient data management",
+            "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+        },
+        {
+            "text": "Virtual health assistants",
+            "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+        },
+        {
+            "text": "AI-driven drug discovery",
+            "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+        }
+    ],
+    "benefits": {
+      "Improved accuracy": "AI enhances diagnosis accuracy, reducing human error.",
+      "Faster patient care": "AI automates processes, speeding up treatments and consultations.",
+      "Cost efficiency": "Reduces administrative overhead and improves resource management."
+    },
+    "problem_solving": {
+      "Challenge": "Delayed diagnosis and treatment inefficiencies.",
+      "AI Solution": "AI-powered imaging and predictive analytics enable faster, more accurate diagnoses, improving patient outcomes."
+    }
+  },
+  {
+    "id": 2,
+    "title": "Finance",
+    "image": "https://facet.com/wp-content/uploads/2023/05/AI-investing-scaled.jpg",
+    "overview": "AI is enhancing fraud detection, customer experience, and financial decision-making in the finance sector.",
+    "key_features": [
+        {
+            "text": "AI-driven fraud detection",
+            "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+        },
+        {
+            "text": "Automated risk assessment",
+            "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+        },
+        {
+            "text": "Personalized banking chatbots",
+            "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+        },
+        {
+            "text": "Predictive financial analytics",
+            "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+        },
+        {
+            "text": "Algorithmic trading",
+            "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+        }
+    ],
+    "benefits": {
+      "Fraud prevention": "Real-time AI fraud monitoring minimizes risks.",
+      "Better customer experience": "Chatbots and AI advisors enhance service quality.",
+      "Smarter investments": "AI predicts financial trends and investment opportunities."
+    },
+    "problem_solving": {
+      "Challenge": "Increasing cases of fraudulent transactions.",
+      "AI Solution": "AI analyzes transaction patterns in real-time, detecting anomalies and preventing fraud before it happens."
+    }
+  },
+  {
+    "id": 3,
+    "title": "Retail & E-commerce",
+    "image": "https://miro.medium.com/v2/resize:fit:1280/0*rKhZCQYrbsU2Z8DS",
+    "overview": "AI optimizes customer experiences, supply chain management, and personalized recommendations in retail.",
+    "key_features": [
+        {
+            "text": "AI-powered recommendation engines",
+            "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+        },
+        {
+            "text": "Automated inventory management",
+            "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+        },
+        {
+            "text": "Personalized customer support",
+            "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+        },
+        {
+            "text": "Price optimization tools",
+            "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+        },
+        {
+            "text": "Visual search technology",
+            "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+        }
+    ],
+    "benefits": {
+      "Increased sales": "AI-driven recommendations enhance customer engagement.",
+      "Better inventory management": "AI prevents stock shortages and overstocking.",
+      "Personalized shopping": "AI enhances user experience with tailored product suggestions."
+    },
+    "problem_solving": {
+      "Challenge": "High cart abandonment rates and poor inventory management.",
+      "AI Solution": "AI personalizes shopping experiences and optimizes inventory levels, reducing losses and improving customer retention."
+    }
+  },
+  {
+    "id": 4,
+    "title": "Manufacturing",
+    "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2020/08/28/shutterstock_1063997141_960x600.jpg?itok=xi3HYxkx",
+    "overview": "AI is revolutionizing manufacturing with predictive maintenance, automation, and quality control.",
+    "key_features": [
+        {
+            "text": "AI-driven predictive maintenance",
+            "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+        },
+        {
+            "text": "Automated quality control",
+            "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+        },
+        {
+            "text": "Supply chain optimization",
+            "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+        },
+        {
+            "text": "Real-time production monitoring",
+            "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+        },
+        {
+            "text": "Smart robotics integration",
+            "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+        }
+    ],
+    "benefits": {
+      "Reduced downtime": "AI predicts equipment failures before they occur.",
+      "Higher production efficiency": "Automation streamlines manufacturing workflows.",
+      "Cost savings": "AI optimizes resource usage, reducing waste."
+    },
+    "problem_solving": {
+      "Challenge": "Unplanned machine breakdowns and high maintenance costs.",
+      "AI Solution": "Predictive maintenance powered by AI reduces downtime, improving efficiency and reducing repair costs."
+    }
+  },
+  {
+    "id": 5,
+    "title": "Education",
+    "image": "https://images.theconversation.com/files/255916/original/file-20190128-108364-jokt5u.jpg?ixlib=rb-4.1.0&q=20&auto=format&w=320&fit=clip&dpr=2&usm=12&cs=strip",
+    "overview": "AI is transforming education by providing personalized learning experiences and automation.",
+    "key_features": [
+      {
+        "text": "AI-powered virtual tutors",
+        "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+      },
+      {
+        "text": "Personalized learning paths",
+        "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+      },
+      {
+        "text": "Automated grading systems",
+        "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+      },
+      {
+        "text": "AI-based plagiarism detection",
+        "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+      },
+      {
+        "text": "Chatbots for student assistance",
+        "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+      }
+    ],
+    "benefits": {
+      "Personalized education": "AI tailors content based on student progress.",
+      "Efficiency for educators": "Automated grading and plagiarism checks save time.",
+      "Improved accessibility": "AI-powered tutors help students anytime, anywhere."
+    },
+    "problem_solving": {
+      "Challenge": "One-size-fits-all learning approaches don’t work for every student.",
+      "AI Solution": "AI personalizes learning, helping students learn at their own pace and improving engagement."
+    }
+  },
+  {
+    "id": 6,
+    "title": "Logistics & Transportation",
+    "image": "https://media.licdn.com/dms/image/v2/D5612AQGVa9VwmqJuFw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1721095732554?e=2147483647&v=beta&t=Er-f6APyHTuKYV7c267_Ggvj4dZbosbC4v1nIuPHXFM",
+    "overview": "AI enhances route optimization, fleet management, and supply chain logistics.",
+    "key_features": [
+      {
+        "text": "AI-driven route optimization",
+        "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+      },
+      {
+        "text": "Automated fleet tracking",
+        "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+      },
+      {
+        "text": "Predictive supply chain analytics",
+        "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+      },
+      {
+        "text": "Smart warehouse automation",
+        "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+      },
+      {
+        "text": "AI-assisted demand forecasting",
+        "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+      }
+    ],
+    "benefits": {
+      "Faster deliveries": "Optimized routes reduce delays.",
+      "Lower costs": "AI predicts demand and optimizes resource allocation.",
+      "Enhanced safety": "AI-driven monitoring improves fleet management."
+    },
+    "problem_solving": {
+      "Challenge": "Inefficient logistics lead to high operational costs.",
+      "AI Solution": "AI-powered route optimization and demand forecasting reduce costs and improve delivery efficiency."
+    }
+  },
+  {
+    "id": 7,
+    "title": "Cybersecurity",
+    "image": "https://datascientest.com/en/files/2024/06/AI-cybersecurity-datascientest-1024x585.jpg",
+    "overview": "AI is strengthening cybersecurity by detecting threats in real-time and automating security responses.",
+    "key_features": [
+      {
+        "text": "AI-powered threat detection",
+        "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+      },
+      {
+        "text": "Automated security response",
+        "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+      },
+      {
+        "text": "AI-driven identity verification",
+        "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+      },
+      {
+        "text": "Network anomaly detection",
+        "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+      },
+      {
+        "text": "AI-assisted vulnerability management",
+        "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+      }
+    ],
+    "benefits": {
+      "Stronger security": "AI detects cyber threats instantly.",
+      "Faster response times": "AI automates threat mitigation.",
+      "Reduced risks": "AI improves fraud detection and prevention."
+    },
+    "problem_solving": {
+      "Challenge": "Increasing cyber threats and data breaches.",
+      "AI Solution": "AI-powered threat detection monitors networks 24/7, preventing cyberattacks before they occur."
+    }
+  },
+  {
+    "id": 8,
+    "title": "Automotive",
+    "image": "https://miro.medium.com/v2/resize:fit:1400/1*6DYlXGCm7KQVePU9Pf-44g.jpeg",
+    "overview": "AI is driving advancements in autonomous vehicles, predictive maintenance, and smart manufacturing.",
+    "key_features": [
+      {
+        "text": "AI-powered self-driving technology",
+        "image": "https://nordicapis.com/wp-content/uploads/8-AI-Driven-Threat-Detection-Tools.png"
+      },
+      {
+        "text": "Predictive vehicle maintenance",
+        "image": "https://media.licdn.com/dms/image/v2/D4E12AQE-BOzBBhWdig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700121101036?e=2147483647&v=beta&t=UN01jLNa6uBTJFhWbU6s3iHUWlLucdese6N16-pUQkY"
+      },
+      {
+        "text": "AI-enhanced driver assistance",
+        "image": "https://img.freepik.com/premium-photo/robot-with-chat-box-concept-chatbot-ai-assistant-ai-generated_878453-284.jpg"
+      },
+      {
+        "text": "Automated manufacturing processes",
+        "image": "https://media.licdn.com/dms/image/v2/D5612AQGO8gMvnIDqTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1725255993708?e=2147483647&v=beta&t=ZuEj9dyUffXbP2tqYj50Ac1kfHFTIksOzyX7cHGzkGU"
+      },
+      {
+        "text": "Smart traffic management",
+        "image": "https://www.qualitymag.com/ext/resources/Issues/2024/July/Vision-and-Sensors/VS0724-FEAT-101-p1FT-GettyImages-1477215853.jpg?1717666178"
+      }
+    ],
+    "benefits": {
+      "Safer driving": "AI reduces human errors.",
+      "Lower maintenance costs": "Predictive AI reduces unexpected breakdowns.",
+      "Efficient manufacturing": "AI-driven automation speeds up production."
+    },
+    "problem_solving": {
+      "Challenge": "High accident rates due to human error.",
+      "AI Solution": "AI-powered driver assistance and autonomous driving improve road safety."
+    }
+  }
+]
